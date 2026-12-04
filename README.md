@@ -18,7 +18,7 @@ A focused sound-pack swapper for FiveM / GTA V players, handling only RESIDENT.r
 
 ## Download
 
-Release upload pending. Once published, download `T5SoundsSwaper.exe` from the [Releases page](https://github.com/T3GB/T5SoundsSwaper/releases).
+download `T5SoundsSwaper.exe` from the [Releases page](https://github.com/T3GB/T5SoundsSwaper/releases).
 
 ## Getting started
 
@@ -29,4 +29,3 @@ Close GTA V / FiveM. Open the application, locate GTA V, add the two sound-pack 
 Include the app version, Windows version and steps to reproduce the issue.
 
 ---
-**By T3GB** · Discord: **@tb3e**
