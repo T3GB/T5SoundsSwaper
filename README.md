@@ -1,4 +1,3 @@
-![T5SoundsSwaper — Swap your FiveM / GTA V sound pack.](assets/banner.svg)
 
 # T5SoundsSwaper
 
