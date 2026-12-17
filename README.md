@@ -1,30 +1,35 @@
-
 # T5SoundsSwaper
 
-A focused sound-pack swapper for FiveM / GTA V players, handling only RESIDENT.rpf and WEAPONS_PLAYER.rpf.
+Swap GTA V sound packs for FiveM or GTA V. Review both sound archives before applying changes.
 
-![Windows](https://img.shields.io/badge/Platform-Windows-38bdf8?style=flat-square) ![Prepared version](https://img.shields.io/badge/Prepared_version-1.1.3-9b81fc?style=flat-square)
+**[Download T5SoundsSwaper 1.1.8 for Windows x64](https://github.com/T3GB/T5SoundsSwaper/releases/download/v1.1.8/T5SoundsSwaper-Setup.exe)** · 3.01 MiB
 
-[Releases](https://github.com/T3GB/T5SoundsSwaper/releases) · [Report a problem](https://github.com/T3GB/T5SoundsSwaper/issues/new/choose)
+## Install
 
-## What you can do
+Run **T5SoundsSwaper-Setup.exe**, choose where to install the app and select **Create a desktop shortcut** if you want one. Setup also adds a Start menu shortcut.
 
-- Swap RESIDENT.rpf and WEAPONS_PLAYER.rpf
-- Drop or browse for your sound-pack files
-- Automatic GTA V folder discovery with a cancellable scan
-- Review files before replacement
-- Choose a backup folder or direct replacement
+## Apply a sound pack
 
-## Download
+1. Close GTA V and FiveM.
+2. Open T5SoundsSwaper and locate the GTA V folder. You can stop the automatic scan and select the folder yourself.
+3. Drop `RESIDENT.rpf` and `WEAPONS_PLAYER.rpf` into the app or browse for them.
+4. Choose a backup folder, review the destination and apply the pack.
 
-download `T5SoundsSwaper.exe` from the [Releases page](https://github.com/T3GB/T5SoundsSwaper/releases).
+Keep the original archives so you can restore them later.
 
-## Getting started
+## Updates and verification
 
-Close GTA V / FiveM. Open the application, locate GTA V, add the two sound-pack files, review the replacement options and apply.
+Open **Settings** and select **Check for updates**. You can also browse the [release history](https://github.com/T3GB/T5SoundsSwaper/releases).
 
-## Feedback
+<details>
+<summary>Verify T5SoundsSwaper 1.1.8 with SHA-256</summary>
 
-Include the app version, Windows version and steps to reproduce the issue.
+Run this command in PowerShell from your download folder and compare the result with the hash below.
 
----
+```powershell
+(Get-FileHash .\T5SoundsSwaper-Setup.exe -Algorithm SHA256).Hash
+```
+
+`18dbf2d69caf332bd15d49eb6be90fd3b27e031bb1c7a1847822f7a3ca440b87`
+
+</details>
